@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>EduPlateforme - Détails du Service</title>
+        <meta name="description" content="Détails complet d'un service éducatif">
+        <!--====  SITE BOOTSTRAP  ====-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <!--====  SITE POUR LES ICON  ====-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <!--====  CSS-STYLE  ====-->
+        <link rel="stylesheet" href="detail-service.css">
+    </head>
+    <body>
+        <!--====  HEADER / NAV  ====-->
+        <header class="site-header">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container">
+                    <a class="navbar-brand logo" href="detail-service.html">
+                        <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                        Edu<span class="logo-accent">Nova</span>
+                    </a>
+                    <!--====  PARTIE BUTTON :HOVER   ====-->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <!--====  MENU EN-HAUT  ====-->
+                    <div class="collapse navbar-collapse" id="navMenu">
+                        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                            <li class="nav-item"><a class="nav-link active" href="../index.html">Accueil</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../service/service.html">Services</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../apropos/apropos.html">À Propos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../contact/contact.html">Contact</a></li>
+                            <li class="nav-item ms-lg-3">
+                            <a class="btn btn-connexion" href="../connexion/connexion.html">
+                                <i class="fa-solid fa-right-to-bracket me-2"></i>Connexion
+                            </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+
+  <!--====  MAIN SECTION ====-->
+  <main class="hero">
+    <div class="hero-badge">COURS VIDÉO</div>
+    <h1>Apprenez à votre rythme,<br/>n'importe où, n'importe quand</h1>
+    <p class="hero-sub">Des milliers de leçons filmées par des experts du secteur, accessibles 24h/24 sur tous vos appareils.</p>
+    <div class="hero-actions">
+      <a href="#videos" class="btn-primary">Voir les cours →</a>
+      <a href="#features" class="btn-ghost">En savoir plus</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">12 000+</span><span class="stat-label">Cours disponibles</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Satisfaction</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">450+</span><span class="stat-label">Formateurs experts</span></div>
+    </div>
+  </main>
+
+  <!--====  FEATEURES ====-->
+  <section class="features" id="features">
+    <div class="section-label">POURQUOI NOS COURS ?</div>
+    <h2>Une expérience d'apprentissage pensée pour vous</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">▶</div>
+        <h3>HD & sous-titres</h3>
+        <p>Chaque cours est filmé en haute définition avec des sous-titres automatiques en français et en anglais.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📥</div>
+        <h3>Téléchargement offline</h3>
+        <p>Téléchargez vos leçons favorites et regardez-les sans connexion internet, en déplacement.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Suivi de progression</h3>
+        <p>Votre tableau de bord personnel garde une trace de chaque leçon vue, quiz réussi et badge obtenu.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔁</div>
+        <h3>Accès à vie</h3>
+        <p>Payez une fois, revenez autant de fois que vous le souhaitez. Vos cours ne disparaissent jamais.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--====  VIDEO SECTION ====-->
+  <section class="video-section" id="videos">
+    <div class="section-label">APERÇU DES COURS</div>
+    <h2>Découvrez nos cours en avant-première</h2>
+    <p class="section-sub">Voici un aperçu de quelques-uns de nos cours les plus populaires, tous disponibles dès votre inscription.</p>
+
+    <div class="videos-grid">
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/9byD3uYzQzk?si=70ceNRg8tAO_BfCj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Développement Web</span>
+          <h3>Introduction au HTML & CSS moderne</h3>
+          <p>Construisez votre première page web de zéro, de la structure au design responsive.</p>
+          <div class="video-meta">
+            <span>⏱ 42 min</span>
+            <span>⭐ 4.9</span>
+            <span>👥 8 200 étudiants</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/KOmibP9DuTc?si=BtzWyAmCtXmR8Gsv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Programmation</span>
+          <h3>Python pour grands débutants</h3>
+          <p>Passez de zéro à votre premier script Python fonctionnel en moins d'une heure.</p>
+          <div class="video-meta">
+            <span>⏱ 58 min</span>
+            <span>⭐ 4.8</span>
+            <span>👥 11 400 étudiants</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/ysz5S6PUM-U" title="Marketing digital" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Marketing</span>
+          <h3>Marketing digital — les bases</h3>
+          <p>SEO, réseaux sociaux, e-mail marketing : maîtrisez les leviers essentiels de la visibilité en ligne.</p>
+          <div class="video-meta">
+            <span>⏱ 35 min</span>
+            <span>⭐ 4.7</span>
+            <span>👥 5 600 étudiants</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" title="JavaScript complet" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Développement Web</span>
+          <h3>JavaScript — cours complet</h3>
+          <p>Variables, fonctions, DOM, ES6+ : tout ce qu'il faut savoir pour rendre vos pages interactives.</p>
+          <div class="video-meta">
+            <span>⏱ 1h 20 min</span>
+            <span>⭐ 4.9</span>
+            <span>👥 14 700 étudiants</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!--====  CTA ====-->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <h2>Prêt à commencer votre apprentissage ?</h2>
+      <p>Rejoignez plus de 50 000 apprenants qui font déjà confiance à EduNova.</p>
+      <a href="../connexion/connexion.html" class="btn-cta">Créer mon compte gratuitement →</a>
+    </div>
+  </section>
+
+
+
+
+        
+        <!--====  SITE BOOTSTRAP  ====-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
