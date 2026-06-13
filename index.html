@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduNova — Plateforme Éducative</title>
+  <!--====  SITE BOOTSTRAP  ====-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" />
+  <!--====  SITE POUR LES ICON  ====-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!--====  CSS-STYLE  ====-->
+  <link rel="stylesheet" href="public/main-css/style.css" />
+</head>
+  <body>
+    
+    <!-- HEADER / NAV -->
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand logo" href="index.html">
+            <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+            Edu<span class="logo-accent">Nova</span>
+          </a>
+          <!--====  PARTIE BUTTON :HOVER   ====-->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!--====  MENU EN-HAUT  ====-->
+          <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+              <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+              <li class="nav-item"><a class="nav-link" href="./service/service.html">Services</a></li>
+              <li class="nav-item"><a class="nav-link" href="./apropos/apropos.html">À Propos</a></li>
+              <li class="nav-item"><a class="nav-link" href="./contact/contact.html">Contact</a></li>
+              <li class="nav-item ms-lg-3">
+                <a class="btn btn-connexion" href="./connexion/connexion.html">
+                  <i class="fa-solid fa-right-to-bracket me-2"></i>Connexion
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!--====  MAIN SECTION ====-->
+    <main>
+      <section class="hero-section">
+        <div class="container">
+          <div class="row align-items-center min-vh-hero">
+            <div class="col-lg-6 hero-content">
+              <span class="hero-badge"><i class="fa-solid fa-bolt me-2"></i>Plateforme #1 en Afrique de l'Ouest</span>
+              <h1 class="hero-title">Apprenez.<br/><span class="text-accent">Grandissez.</span><br/>Réussissez.</h1>
+              <p class="hero-description">EduNova est la plateforme éducative qui connecte les apprenants aux meilleures ressources pédagogiques numériques, en français, pour tous les niveaux.</p>
+              <div class="hero-actions">
+                <!--====  PARTIE DECOUVERT ====-->
+                <a href="./service/service.html" class="btn btn-primary-custom">
+                  Découvrir les services <i class="fa-solid fa-arrow-right ms-2"></i>
+                </a>
+                <a href="./apropos/apropos.html" class="btn btn-outline-custom">
+                  En savoir plus
+                </a>
+              </div>
+              <!--====  LES % POUR NOS COURS ====-->
+              <div class="hero-stats">
+                <div class="stat-item">
+                  <span class="stat-number">12k+</span>
+                  <span class="stat-label">Apprenants</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                  <span class="stat-number">320</span>
+                  <span class="stat-label">Cours</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                  <span class="stat-number">98%</span>
+                  <span class="stat-label">Satisfaction</span>
+                </div>
+            </div>
+          </div>
+          <!--====  PARTIE FLOAT ====-->
+          <div class="col-lg-6 hero-visual">
+            <div class="hero-card-stack">
+              <div class="hero-float-card card-1">
+                <i class="fa-solid fa-video text-accent"></i>
+                <span>Cours en ligne HD</span>
+              </div>
+              <div class="hero-float-card card-2">
+                <i class="fa-solid fa-certificate text-accent"></i>
+                <span>Certificats reconnus</span>
+              </div>
+              <div class="hero-float-card card-3">
+                <i class="fa-solid fa-users text-accent"></i>
+                <span>Communauté active</span>
+              </div>
+              <div class="hero-main-visual">
+                <div class="visual-ring ring-1"></div>
+                <div class="visual-ring ring-2"></div>
+                <div class="visual-center">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <!--====  SECTION SERVICE  ====-->
+      <section class="services-preview section-pad">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">Nos services</span>
+            <h2 class="section-title">Tout ce dont vous avez besoin pour apprendre</h2>
+            <p class="section-subtitle">Des outils pédagogiques modernes pour un apprentissage efficace et engageant.</p>
+          </div>
+          <!--====  PREMIERE ARTICLE  ====-->
+          <div class="row g-4 mt-2">
+            <div class="col-md-6 col-lg-3">
+              <article class="service-card">
+                <div class="service-card-icon">
+                  <i class="fa-solid fa-play-circle"></i>
+                </div>
+                <h3 class="service-card-title">Cours Vidéo</h3>
+                <p class="service-card-desc">Des leçons filmées par des experts, accessibles à tout moment, à votre rythme.</p>
+                <a href="service/service.html" class="service-card-link">Voir <i class="fa-solid fa-arrow-right ms-1"></i></a>
+              </article>
+            </div>
+            <!--====  DEUXIEME ARTICLE  ====-->
+            <div class="col-md-6 col-lg-3">
+              <article class="service-card">
+                <div class="service-card-icon">
+                  <i class="fa-solid fa-chalkboard-teacher"></i>
+                </div>
+                <h3 class="service-card-title">Tutorat Live</h3>
+                <p class="service-card-desc">Sessions interactives en direct avec des tuteurs diplômés et passionnés.</p>
+                <a href="service/service.html" class="service-card-link">Voir <i class="fa-solid fa-arrow-right ms-1"></i></a>
+              </article>
+            </div>
+            <!--====  TROISIEME ARTICLE  ====-->
+            <div class="col-md-6 col-lg-3">
+              <article class="service-card">
+                <div class="service-card-icon">
+                  <i class="fa-solid fa-book-open"></i>
+                </div>
+                <h3 class="service-card-title">Bibliothèque</h3>
+                <p class="service-card-desc">Milliers de ressources PDF, exercices et quiz pour approfondir vos connaissances.</p>
+                <a href="service/service.html" class="service-card-link">Voir <i class="fa-solid fa-arrow-right ms-1"></i></a>
+              </article>
+            </div>
+            <!--====  QUTRIEME ARTICLE  ====-->
+            <div class="col-md-6 col-lg-3">
+              <article class="service-card">
+                <div class="service-card-icon">
+                  <i class="fa-solid fa-certificate"></i>
+                </div>
+                <h3 class="service-card-title">Certifications</h3>
+                <p class="service-card-desc">Obtenez des certifications reconnues pour valoriser vos compétences acquises.</p>
+                <a href="service/service.html" class="service-card-link">Voir <i class="fa-solid fa-arrow-right ms-1"></i></a>
+              </article>
+            </div>
+          </div>
+          <!--====  SERVICE TARGET  ====-->
+          <div class="text-center mt-5">
+            <a href="service/service.html" class="btn btn-primary-custom">Tous nos services <i class="fa-solid fa-arrow-right ms-2"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <!--====  WHY SECTION  ====-->
+      <section class="why-section section-pad">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+              <span class="section-tag">Pourquoi EduNova ?</span>
+              <h2 class="section-title">Une expérience d'apprentissage repensée pour vous</h2>
+              <p class="section-subtitle">Nous combinons technologie et pédagogie pour vous offrir la meilleure expérience d'apprentissage possible.</p>
+              <ul class="why-list">
+                <li><i class="fa-solid fa-circle-check"></i> Contenus 100% en français</li>
+                <li><i class="fa-solid fa-circle-check"></i> Accès illimité 24h/24 et 7j/7</li>
+                <li><i class="fa-solid fa-circle-check"></i> Suivi personnalisé de progression</li>
+                <li><i class="fa-solid fa-circle-check"></i> Communauté d'entraide active</li>
+                <li><i class="fa-solid fa-circle-check"></i> Certifications reconnues</li>
+              </ul>
+              <!--====  NOTRE HISTORIQUE  ====-->
+              <a href="apropos.html" class="btn btn-primary-custom mt-3">Notre histoire</a>
+            </div>
+            <!--====  LES POSSIBLITES QUE VOUS DEVEZ APPREENDRE  ====-->
+            <div class="col-lg-7">
+              <div class="why-grid">
+                <!--====  AVEC TON TEL  ====-->
+                <div class="why-item">
+                  <div class="why-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                  <h4>100% Mobile</h4>
+                  <p>Apprenez depuis n'importe quel appareil, partout dans le monde.</p>
+                </div>
+                <!--====  AVEC IA  ====-->
+                <div class="why-item why-item-accent">
+                  <div class="why-icon"><i class="fa-solid fa-brain"></i></div>
+                  <h4>IA Personnalisée</h4>
+                  <p>Notre moteur adapte le contenu à votre style et rythme d'apprentissage.</p>
+                </div>
+                <!--====  QUESTION DE SECURITE  ====-->
+                <div class="why-item why-item-accent">
+                  <div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                  <h4>Sécurisé</h4>
+                  <p>Vos données et votre progression sont protégées et sécurisées.</p>
+                </div>
+                <!--====  L'ENCOURAGEMENT  ====-->
+                <div class="why-item">
+                  <div class="why-icon"><i class="fa-solid fa-trophy"></i></div>
+                  <h4>Gamification</h4>
+                  <p>Badges, points et classements pour rester motivé tout au long de votre parcours.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--====  TEMOINIAGE  ====-->
+      <section class="testimonials-section section-pad">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">Témoignages</span>
+            <h2 class="section-title">Ce que disent nos apprenants</h2>
+          </div>
+          <!--====  CE QUE DISE AMINA  ====-->
+          <div class="row g-4 mt-2">
+            <div class="col-md-4">
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">"EduNova a transformé ma façon d'apprendre. Les cours sont clairs, bien structurés et vraiment adaptés à nos réalités africaines."</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                  <div>
+                    <strong>Aminata Diallo</strong>
+                    <span>Étudiante, Dakar</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!--====  CE QUE DISE MOUSSA KONATE  ====-->
+            <div class="col-md-4">
+              <div class="testimonial-card testimonial-featured">
+                <div class="testimonial-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Grâce aux certifications EduNova, j'ai pu décrocher mon premier emploi en développement web. Une plateforme qui change vraiment les vies !"</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                  <div>
+                    <strong>Moussa Konaté</strong>
+                    <span>Développeur Junior, Abidjan</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!--====  CE QUE DISE FATOU  ====-->
+            <div class="col-md-4">
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p class="testimonial-text">"Les tuteurs sont exceptionnels et très disponibles. Le tutorat live est une vraie valeur ajoutée par rapport aux autres plateformes."</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                  <div>
+                    <strong>Fatou Sow</strong>
+                    <span>Enseignante, Thiès</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--====  NOTRE FACON DE VIVRE ET QUELQUE SOUVENIR  ====-->
+      <section class="recent-photos-section section-pad">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-5">
+              <span class="section-tag">Moments EduNova</span>
+              <h2 class="section-title">La vie sur notre plateforme</h2>
+              <p class="section-subtitle">Des milliers d'apprenants actifs chaque jour, une communauté soudée et engagée dans la réussite collective.</p>
+              <a href="service.html" class="btn btn-primary-custom mt-2">Rejoindre la communauté</a>
+            </div>
+            <div class="col-lg-7">
+              <div class="photos-grid">
+                <div class="photo-item photo-1">
+                  <div class="photo-overlay"><span>Cours en ligne</span></div>
+                  <img src="./public/image/formation.jpg" alt="Cours en ligne" />
+                </div>
+                <div class="photo-item photo-2">
+                  <div class="photo-overlay"><span>Tutorat live</span></div>
+                  <img src="./public/image/apropos.jpg" alt="Tutorat" />
+                </div>
+                <div class="photo-item photo-3">
+                  <div class="photo-overlay"><span>Bibliothèque</span></div>
+                  <img src="./public/image/UNIVERSITE.jpg" alt="Bibliothèque" />
+                </div>
+                <div class="photo-item photo-4">
+                  <div class="photo-overlay"><span>Remise de certificats</span></div>
+                  <img src="./public/image/business-team-watching-discussing-project-presentation.jpg" alt="Certificats" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--====  DEMANDEMENT  ====-->
+      <section class="cta-section">
+        <div class="container text-center">
+          <h2 class="cta-title">Prêt à commencer votre aventure éducative ?</h2>
+          <p class="cta-sub">Rejoignez plus de 12 000 apprenants qui font confiance à EduNova.</p>
+          <div class="cta-actions">
+            <a href="./connexion/connexion.html" class="btn btn-primary-custom btn-lg">Commencer gratuitement</a>
+            <a href="./contact/contact.html" class="btn btn-outline-custom btn-lg">Nous contacter</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!--====  FOOTER  ====-->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <a class="footer-brand" href="accueil.html">
+              <i class="fa-solid fa-graduation-cap me-2"></i>Edu<span>Nova</span>
+            </a>
+            <p class="footer-desc">La plateforme éducative numérique de référence pour les apprenants francophones.</p>
+            <div class="footer-socials">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <!--====  MENU EN-BAS  ====-->
+          <div class="col-6 col-lg-2 offset-lg-1">
+            <h5 class="footer-heading">Navigation</h5>
+            <ul class="footer-links">
+              <li><a href="accueil.html">Accueil</a></li>
+              <li><a href="service.html">Services</a></li>
+              <li><a href="apropos.html">À Propos</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <!--====  SERVICE-DETAILERS  ====-->
+          <div class="col-6 col-lg-2">
+            <h5 class="footer-heading">Services</h5>
+            <ul class="footer-links">
+              <li><a href="./detail-service/detail-service.html">Cours Vidéo</a></li>
+              <li><a href="./detail-service/detail-service.html">Tutorat Live</a></li>
+              <li><a href="./detail-service/detail-service.html">Bibliothèque</a></li>
+              <li><a href="./detail-service/detail-service.html">Certifications</a></li>
+            </ul>
+          </div>
+          <!--====  NOS QUELQUES INFOS  ====-->
+          <div class="col-lg-3">
+            <h5 class="footer-heading">Contact</h5>
+            <ul class="footer-contact-list">
+              <li><i class="fa-solid fa-location-dot"></i> THIES, Sénégal</li>
+              <li><i class="fa-solid fa-envelope"></i> mamecheikhs674@gmail.sn</li>
+              <li><i class="fa-solid fa-phone"></i> +221 77 206 48 80</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2023 EduNova. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+    <!--====  SITE BOOTSTRAP  ====-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
